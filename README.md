@@ -84,7 +84,7 @@ Codenest/
 
 ### 1. Clone the Repository
 ```
-git clone https://github.com/Keval-Hingu/CodeNest-v2.git
+git clone https://github.com/M33t12/CodeNest
 cd codenest
 ```
 
